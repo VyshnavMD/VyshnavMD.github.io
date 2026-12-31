@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Vyshnav MD — Software Developer</title>
+    <title>Vyshnav MD — Software &amp; Applied ML</title>
     <meta
       name="description"
-      content="Software projects by Vyshnav MD. Try Grison, a 49M parameter language model trained from scratch, and explore EVE and BytLearn."
+      content="Vyshnav MD — software development, applied machine learning, and distributed systems. Features Grison (a 49.26M-parameter language model running via WebAssembly), EVE, and BytLearn."
     />
     <link rel="icon" href="mark.svg" />
     <script>
@@ -59,11 +59,11 @@
     <main>
       <section class="hero">
         <div>
-          <div class="eyebrow">Software developer</div>
+          <div class="eyebrow">Software &amp; Applied ML</div>
           <h1>Vyshnav MD<span>.</span></h1>
           <p>
-            I build small language models and the systems they run on. My latest
-            experiment, Grison, runs right in your browser.
+            Building small language models, distributed systems, and practical
+            software. Run Grison locally in your browser via WebAssembly.
           </p>
           <div class="actions">
             <a class="primary" href="#work">View work <span>↓</span></a
@@ -101,16 +101,16 @@
         <article>
           <img src="diagram-0.svg" width="600" height="340" alt="" />
           <div>
-            <small>01 &nbsp;/&nbsp; Language model</small>
+            <small>01 &nbsp;/&nbsp; Small language model</small>
             <h3>Grison</h3>
             <p>
-              I trained a 49.26M parameter English model from scratch on two
-              billion tokens using free Kaggle GPUs. Then I built a WebAssembly
-              demo so anyone can try it locally.
+              A 49.26M-parameter English transformer trained from scratch on two
+              billion tokens using free Kaggle GPUs. Includes grounded QA
+              evaluation experiments and a local WebAssembly inference demo.
             </p>
             <div class="stack">Python · PyTorch · Rust · WebAssembly</div>
             <div class="links">
-              <button class="chat">Chat with Grison →</button
+              <button class="chat">Launch demo →</button
               ><a href="https://github.com/VyshnavMD/Grison">Source ↗</a
               ><a
                 href="https://github.com/VyshnavMD/Grison/blob/main/RESULTS.md"
@@ -125,9 +125,10 @@
             <small>02 &nbsp;/&nbsp; Distributed systems</small>
             <h3>EVE</h3>
             <p>
-              A team project for running AI jobs across multiple machines. A
-              coordinator queues work, and each worker keeps a local record so
-              it can recover after an interruption.
+              A multi-machine orchestration system for AI workloads. A central
+              coordinator dispatches tasks through a PostgreSQL queue, while
+              workers keep local receipts and checkpoints to resume after
+              interruptions.
             </p>
             <div class="stack">FastAPI · React · PostgreSQL · SQLite</div>
             <div class="links">
@@ -142,12 +143,13 @@
         <article>
           <img src="diagram-2.svg" width="600" height="340" alt="" />
           <div>
-            <small>03 &nbsp;/&nbsp; Education</small>
+            <small>03 &nbsp;/&nbsp; Applied AI &amp; Education</small>
             <h3>BytLearn</h3>
             <p>
-              A study workspace we built for NEET-UG students. Students can ask
-              questions across 79 NCERT chapters and check the source material
-              behind an answer.
+              A retrieval-augmented study workspace for NEET-UG preparation
+              spanning 79 NCERT chapters across biology, physics, and chemistry.
+              A FastAPI and pgvector backend grounds answers in textbook
+              passages.
             </p>
             <div class="stack">
               JavaScript · FastAPI · PostgreSQL · pgvector
@@ -168,13 +170,15 @@
         <h2>About me</h2>
         <div>
           <p>
-            I’m Vyshnav. I’ve completed the BCA stage of my integrated MCA and
-            I’m working toward my master’s.
+            I’m Vyshnav MD, an integrated MCA student who has completed the BCA
+            stage and is currently working toward the master’s degree.
           </p>
           <p>
-            I build software, backend systems, and small language models from
-            scratch. Recent projects include Grison (trained on free Kaggle
-            GPUs), EVE, and BytLearn.
+            My work centers on applied machine learning, backend engineering,
+            and distributed systems. Recent projects include training a
+            49.26M-parameter language model from scratch (Grison), coordinating
+            fault-tolerant AI workers (EVE), and building retrieval-grounded
+            study tools (BytLearn).
           </p>
         </div>
       </section>
@@ -200,8 +204,8 @@
         ><button id="close">Close ×</button>
       </div>
       <p>
-        Experimental model. Answers can be incorrect. Loading the weights
-        downloads 99 MB.
+        Experimental 49.26M-parameter model; outputs may be inaccurate.
+        Initializing inference downloads 99 MB of weights to your browser.
       </p>
       <iframe title="Chat with Grison" src="about:blank"></iframe>
     </dialog>
