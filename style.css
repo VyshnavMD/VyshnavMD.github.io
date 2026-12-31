@@ -391,3 +391,75 @@ body:has(dialog[open]) {
     scroll-behavior: smooth;
   }
 }
+
+#theme {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin-inline: -8px;
+  border-radius: 50%;
+}
+#theme:hover {
+  background: var(--line);
+}
+.sun,
+[data-theme="dark"] .moon {
+  display: none;
+}
+[data-theme="dark"] .sun {
+  display: block;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #f1f5ff;
+  --line: #2a3446;
+  --blue: #8caeff;
+}
+[data-theme="dark"] :is(body, figcaption, #motion, dialog) {
+  background: #0c111b;
+}
+[data-theme="dark"] :is(p, .stack, figcaption, #motion) {
+  color: #b5c1d6;
+}
+[data-theme="dark"] .actions .chat {
+  border-color: #455269;
+}
+[data-theme="dark"] .actions .primary {
+  color: #091329;
+}
+[data-theme="dark"] .primary:hover {
+  background: #afc8ff;
+}
+[data-theme="dark"] figure {
+  background-image: radial-gradient(#293955 0.8px, transparent 1px);
+}
+[data-theme="dark"] canvas {
+  filter: brightness(1.42) saturate(0.8);
+}
+[data-theme="dark"] .brand img {
+  filter: brightness(1.75);
+}
+[data-theme="dark"] article img {
+  filter: brightness(0.86);
+}
+@media (max-width: 400px) {
+  nav {
+    gap: 10px;
+  }
+  .brand {
+    font-size: 14px;
+  }
+  .brand img {
+    width: 22px;
+  }
+}
+@media (max-width: 350px) {
+  .brand img {
+    display: none;
+  }
+  nav {
+    gap: 8px;
+    font-size: 12px;
+  }
+}

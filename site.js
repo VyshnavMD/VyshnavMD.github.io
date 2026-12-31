@@ -1,3 +1,22 @@
+const themeButton = document.querySelector("#theme");
+function refreshTheme() {
+  applyTheme();
+  themeButton.setAttribute(
+    "aria-pressed",
+    document.documentElement.dataset.theme === "dark",
+  );
+}
+themeButton.onclick = () => {
+  preference =
+    document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  try {
+    localStorage.setItem("theme", preference);
+  } catch {}
+  refreshTheme();
+};
+systemTheme.addEventListener("change", refreshTheme);
+refreshTheme();
+
 const dialog = document.querySelector("dialog"),
   frame = dialog.querySelector("iframe");
 document.querySelectorAll(".chat").forEach(
@@ -135,4 +154,3 @@ canvas.onlostpointercapture = () => {
   update();
 };
 update();
-
